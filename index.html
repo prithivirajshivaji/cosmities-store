@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GLOWFACE | Beauty Store</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <a href="index.html" class="logo">
+        GLOW<span>FACE.</span>
+    </a>
+
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="menu-icon">
+        <i class="fas fa-bars"></i>
+    </label>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+
+        <div class="dropdown">
+            <a href="shop.html">Shop <i class="fas fa-angle-down"></i></a>
+            <div class="dropdown-menu">
+                <a href="shop.html">Makeup</a>
+                <a href="skincare.html">Skin Care</a>
+                <a href="shop.html">Hair Care</a>
+                <a href="shop.html">Beauty Essentials</a>
+            </div>
+        </div>
+
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+
+        <a href="shop.html" class="nav-cart">
+            <i class="fas fa-shopping-bag"></i>
+        </a>
+    </nav>
+</header>
+
+<!-- MOVING TEXT -->
+<div class="moving-text">
+    <div>
+        BEAUTY BEGINS WITH YOU ✦
+        FLAT 30% OFF ✦
+        GLOW EVERY DAY ✦
+        FREE SHIPPING ✦
+    </div>
+</div>
+
+<!-- HERO CAROUSEL -->
+<section class="hero">
+
+    <div class="slider">
+
+        <div class="slide slide1">
+            <div class="hero-content">
+                <span>NEW BEAUTY COLLECTION</span>
+                <h1>Discover Your Natural Glow</h1>
+                <p>Explore premium cosmetics and skincare products.</p>
+                <a href="shop.html" class="btn">Shop Now</a>
+            </div>
+        </div>
+
+        <div class="slide slide2">
+            <div class="hero-content">
+                <span>BEAUTY ESSENTIALS</span>
+                <h1>Feel Beautiful Every Day</h1>
+                <p>Find your favourite beauty products here.</p>
+                <a href="skincare.html" class="btn">Explore Now</a>
+            </div>
+        </div>
+
+        <div class="slide slide3">
+            <div class="hero-content">
+                <span>SPECIAL COLLECTION</span>
+                <h1>Love Your Skin</h1>
+                <p>Make your skincare routine special.</p>
+                <a href="shop.html" class="btn">Discover More</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="categories section">
+
+    <div class="section-title" data-aos="fade-up">
+        <span>OUR COLLECTION</span>
+        <h2>Shop By Category</h2>
+    </div>
+
+    <div class="category-container">
+
+        <div class="category-card" data-aos="zoom-in">
+            <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=500" alt="Makeup">
+            <h3>Makeup</h3>
+            <a href="shop.html">Explore More</a>
+        </div>
+
+        <div class="category-card" data-aos="zoom-in">
+            <img src="https://th.bing.com/th/id/OPAC.dEmdBLLh0mf0kg474C474?w=380&h=380&o=5&dpr=1.5&pid=21.1" alt="Skincare">
+            <h3>Skin Care</h3>
+            <a href="skincare.html">Explore More</a>
+        </div>
+
+        <div class="category-card" data-aos="zoom-in">
+            <img src="data:image/webp;base64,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" alt="Perfume">
+            <h3>Perfumes</h3>
+            <a href="shop.html">Explore More</a>
+        </div>
+
+        <div class="category-card" data-aos="zoom-in">
+            <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=500" alt="Beauty products">
+            <h3>Beauty Essentials</h3>
+            <a href="shop.html">Explore More</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- FEATURED PRODUCTS -->
+<section class="products section">
+
+    <div class="section-title" data-aos="fade-up">
+        <span>BEST SELLERS</span>
+        <h2>Featured Products</h2>
+    </div>
+
+    <div class="product-container">
+
+        <div class="product-card" data-aos="fade-up">
+            <div class="product-img">
+                <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=500" alt="Face serum">
+                <span class="sale">-20%</span>
+                <div class="product-icons">
+                    <a href="#"><i class="fas fa-heart"></i></a>
+                    <a href="#"><i class="fas fa-eye"></i></a>
+                </div>
+            </div>
+            <div class="product-info">
+                <h3>Vitamin C Serum</h3>
+                <div class="stars">★★★★★</div>
+                <p>₹499 <del>₹699</del></p>
+                <a href="contact.html" class="btn">Enquire Now</a>
+            </div>
+        </div>
+
+        <div class="product-card" data-aos="fade-up">
+            <div class="product-img">
+                <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=500" alt="Makeup kit">
+                <span class="sale">New</span>
+            </div>
+            <div class="product-info">
+                <h3>Luxury Makeup Kit</h3>
+                <div class="stars">★★★★★</div>
+                <p>₹899 <del>₹1099</del></p>
+                <a href="contact.html" class="btn">Enquire Now</a>
+            </div>
+        </div>
+
+        <div class="product-card" data-aos="fade-up">
+            <div class="product-img">
+                <img src="data:image/webp;base64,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" alt="Moisturizer">
+            </div>
+            <div class="product-info">
+                <h3>Daily Moisturizer</h3>
+                <div class="stars">★★★★★</div>
+                <p>₹399 <del>₹599</del></p>
+                <a href="contact.html" class="btn">Enquire Now</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- OFFER BANNER -->
+<section class="offer" data-aos="fade-up">
+    <div>
+        <span>LIMITED TIME OFFER</span>
+        <h2>Beauty Sale Up To 40% OFF</h2>
+        <p>Discover your favourite beauty essentials.</p>
+        <a href="shop.html" class="btn">Shop Collection</a>
+    </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="features section">
+
+    <div class="section-title" data-aos="fade-up">
+        <span>OUR PROMISE</span>
+        <h2>Why Choose GLOWIFY?</h2>
+    </div>
+
+    <div class="feature-container">
+
+        <div data-aos="fade-up">
+            <i class="fas fa-gem"></i>
+            <h3>Premium Products</h3>
+            <p>Carefully selected beauty essentials.</p>
+        </div>
+
+        <div data-aos="fade-up">
+            <i class="fas fa-truck"></i>
+            <h3>Fast Delivery</h3>
+            <p>Convenient delivery to your doorstep.</p>
+        </div>
+
+        <div data-aos="fade-up">
+            <i class="fas fa-leaf"></i>
+            <h3>Quality Care</h3>
+            <p>Products for your beauty routine.</p>
+        </div>
+
+        <div data-aos="fade-up">
+            <i class="fas fa-headset"></i>
+            <h3>Customer Support</h3>
+            <p>We are here to help you.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section class="testimonial section" data-aos="fade-up">
+    <div class="section-title">
+        <span>HAPPY CUSTOMERS</span>
+        <h2>What Our Customers Say</h2>
+    </div>
+
+    <div class="review">
+        <i class="fas fa-quote-left"></i>
+        <p>"Amazing beauty collection and lovely shopping experience."</p>
+        <h3>Happy Customer</h3>
+        <div class="stars">★★★★★</div>
+    </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+    <h2>Subscribe To Our Newsletter</h2>
+    <p>Get updates about new arrivals and special offers.</p>
+    <form>
+        <input type="email" placeholder="Enter your email">
+        <button type="submit">Subscribe</button>
+    </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-container">
+
+        <div>
+            <h2 class="logo">GLOW<span>FACE.</span></h2>
+            <p>Your beauty, your confidence, your glow.</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-pinterest"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+
+        <div>
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="shop.html">Shop</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div>
+            <h3>Categories</h3>
+            <a href="shop.html">Makeup</a>
+            <a href="skincare.html">Skin Care</a>
+            <a href="shop.html">Hair Care</a>
+            <a href="gallery.html">Gallery</a>
+        </div>
+
+        <div>
+            <h3>Contact Us</h3>
+            <p><i class="fas fa-phone"></i> +91 8220248338</p>
+            <p><i class="fas fa-envelope"></i> glowface@gmail.com</p>
+            <p><i class="fas fa-map-marker-alt"></i> India</p>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        <p>@ 2026 GLOWFACE. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    AOS.init({
+        duration: 1000,
+        once: true,
+        offset: 100
+    });
+</script>
+
+</body>
+</html>
